@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "title": {
+    "en": "melo7up DSH Plugins",
+    "zh": "melo7up 的 DSH 插件"
+  },
+  "description": {
+    "en": "Self-maintained DeepSeek Harness plugins by melo7up.",
+    "zh": "melo7up 自维护的 DeepSeek Harness 插件列表。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-wait-reply",
+      "title": {
+        "en": "Wait for replies",
+        "zh": "等待回复"
+      },
+      "description": {
+        "en": "Waits for child and current-turn background results, requests a complete final answer in the same turn, and clears post-collapse bottom spacers.",
+        "zh": "等待子智能体与本轮后台任务结果，补充结果后在同一轮生成完整最终回答，并清除步骤收起后在回复下方留下的空白垫子。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZjRiM2EiLz4KICA8cGF0aCBkPSJNMTYgNDJWMjRoMTRsNi02djI0SDE2eiIgZmlsbD0iI2Y0ZjFlOCIvPgogIDxyZWN0IHg9IjM0IiB5PSIyOCIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiByeD0iMiIgZmlsbD0iI2Q3ZTZkYyIvPgogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMjAiIHI9IjYiIGZpbGw9IiNlNmIxNWMiLz4KPC9zdmc+Cg==",
+      "author": "melo7up",
+      "homepage": "https://github.com/melo7up/dsh-wait-reply#readme",
+      "repository": {
+        "url": "https://github.com/melo7up/dsh-wait-reply"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.8",
+          "publishTimestamp": 1798615591,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/melo7up/dsh-wait-reply",
+            "commit": "c298d876d1f254e77c895b9d42d039f41b76c8b9"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.2 || ^0.3.0-rc.1 || ^0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.1.7",
+          "publishTimestamp": 1798599237,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/melo7up/dsh-wait-reply",
+            "commit": "5eaebd10808cd582dc37d0b6cd164489c4aea621"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.2 || ^0.3.0-rc.1 || ^0.4.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-token-usage-stats",
+      "title": {
+        "en": "Token usage stats",
+        "zh": "Token 用量统计"
+      },
+      "description": {
+        "en": "Open Usage at the bottom of the sidebar to view token usage and request counts across local DSH sessions. Set model rates under Pricing settings to see separate spending estimates in CNY and USD.",
+        "zh": "点击侧边栏底部的「用量统计」，查看本地 DSH 会话的 Token 用量和请求次数。在「价格配置」中设置各模型的单价，分别查看人民币和美元费用估算。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idG9rZW4tdXNhZ2UtYmx1ZSIgeDE9IjEwIiB5MT0iOCIgeDI9IjI2IiB5Mj0iMjgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzRCOTFFOCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MDVERDAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxnIGZpbGw9InVybCgjdG9rZW4tdXNhZ2UtYmx1ZSkiPgogICAgPHJlY3QgeD0iOCIgeT0iMTciIHdpZHRoPSI1IiBoZWlnaHQ9IjgiIHJ4PSIxLjI1Ii8+CiAgICA8cmVjdCB4PSIxNS41IiB5PSIxMi41IiB3aWR0aD0iNSIgaGVpZ2h0PSIxMi41IiByeD0iMS4yNSIvPgogICAgPHJlY3QgeD0iMjMiIHk9IjgiIHdpZHRoPSI1IiBoZWlnaHQ9IjE3IiByeD0iMS4yNSIvPgogICAgPHJlY3QgeD0iNyIgeT0iMjciIHdpZHRoPSIyMiIgaGVpZ2h0PSIyIiByeD0iMSIvPgogIDwvZz4KPC9zdmc+Cg==",
+      "author": "melo7up",
+      "homepage": "https://github.com/melo7up/dsh-token-usage-stats#readme",
+      "repository": {
+        "url": "https://github.com/melo7up/dsh-token-usage-stats"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "deepseek",
+          "harness",
+          "plugin",
+          "token",
+          "usage",
+          "analytics"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.21",
+          "publishTimestamp": 1798615621,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/melo7up/dsh-token-usage-stats",
+            "commit": "6e737217700dbb0d94a2ab8f7d32ec89d775712c"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.1 || ^0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.3.20",
+          "publishTimestamp": 1798603791,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/melo7up/dsh-token-usage-stats",
+            "commit": "319052b214a148eba9c20cf48d4ddf6e9e7151f2"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.1 || ^0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.3.19",
+          "publishTimestamp": 1798598791,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/melo7up/dsh-token-usage-stats",
+            "commit": "b6182af6f7f4e46ad6062c20a1d5e299e158a141"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.1 || ^0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.3.18",
+          "publishTimestamp": 1798596595,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/melo7up/dsh-token-usage-stats",
+            "commit": "b7b2dc32279629b0904aef15542ca4e06c976577"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.1 || ^0.4.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}

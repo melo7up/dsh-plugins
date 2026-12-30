@@ -1,0 +1,14 @@
+[
+  {
+    "name": "dsh-wait-reply",
+    "repoUrl": "https://github.com/melo7up/dsh-wait-reply",
+    "cloneUrl": "https://github.com/melo7up/dsh-wait-reply.git",
+    "author": "melo7up"
+  },
+  {
+    "name": "dsh-token-usage-stats",
+    "repoUrl": "https://github.com/melo7up/dsh-token-usage-stats",
+    "cloneUrl": "https://github.com/melo7up/dsh-token-usage-stats.git",
+    "author": "melo7up"
+  }
+]
