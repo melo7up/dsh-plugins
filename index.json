@@ -136,6 +136,46 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-git-change",
+      "title": {
+        "en": "Git status badge",
+        "zh": "Git 变更角标"
+      },
+      "description": {
+        "en": "Git status badge in the DSH composer tool row: branch, changed-file count and +added/-deleted lines on hover.",
+        "zh": "在输入框工具行右端显示 Git 状态角标，悬停可查看分支名、变更文件数和新增、删除行数。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aCBkPSJNMTEgMTAuNVYyNS41TTExIDE3QTEzLjUgNC41IDAgMCAwIDI0LjUgMTIuNSIgc3Ryb2tlPSJ1cmwoI2dpdC1jaGFuZ2UtYmx1ZSkiIHN0cm9rZS13aWR0aD0iMyIvPgogIDxnIGZpbGw9InVybCgjZ2l0LWNoYW5nZS1ibHVlKSI+CiAgICA8Y2lyY2xlIGN4PSIxMSIgY3k9IjEwLjUiIHI9IjMuNSIvPgogICAgPGNpcmNsZSBjeD0iMTEiIGN5PSIyNS41IiByPSIzLjUiLz4KICAgIDxjaXJjbGUgY3g9IjI0LjUiIGN5PSIxMi41IiByPSIzLjUiLz4KICA8L2c+CiAgPHBhdGggZD0iTTIwLjEgMjEuNkgyNS45TTIzIDE4LjdWMjQuNSIgc3Ryb2tlPSIjMkVBMDQzIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTIwLjEgMjguMkgyNS45IiBzdHJva2U9IiNFNTUzNEIiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ2l0LWNoYW5nZS1ibHVlIiB4MT0iOSIgeTE9IjgiIHgyPSIxNSIgeTI9IjMwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM4NkI4RjUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNTI2OUUxIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KPC9zdmc+Cg==",
+      "author": "melo7up",
+      "homepage": "https://github.com/melo7up/dsh-git-change#readme",
+      "repository": {
+        "url": "https://github.com/melo7up/dsh-git-change"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "git",
+          "git-status",
+          "badge",
+          "composer",
+          "ui"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798618518,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/melo7up/dsh-git-change",
+            "commit": "be056d8015b3d4088f220335a10e730704e1c4c2"
+          }
+        }
+      ]
     }
   ]
 }

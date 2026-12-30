@@ -9,6 +9,7 @@ test('index.json is a valid format-1 catalog containing the configured plugins',
   const names = index.plugins.map((p) => p.name)
   assert.ok(names.includes('dsh-wait-reply'))
   assert.ok(names.includes('dsh-token-usage-stats'))
+  assert.ok(names.includes('dsh-git-change'))
   for (const plugin of index.plugins) {
     assert.ok(plugin.title?.en && plugin.title?.zh)
     assert.ok(plugin.icon?.startsWith('data:image/svg+xml;base64,'))

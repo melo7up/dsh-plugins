@@ -10,5 +10,11 @@
     "repoUrl": "https://github.com/melo7up/dsh-token-usage-stats",
     "cloneUrl": "https://github.com/melo7up/dsh-token-usage-stats.git",
     "author": "melo7up"
+  },
+  {
+    "name": "dsh-git-change",
+    "repoUrl": "https://github.com/melo7up/dsh-git-change",
+    "cloneUrl": "https://github.com/melo7up/dsh-git-change.git",
+    "author": "melo7up"
   }
 ]
